@@ -13,7 +13,7 @@ builder.Services.AddCors(options =>
     {
         policy.AllowAnyHeader()
               .AllowAnyMethod()
-              .WithOrigins("http://localhost:5173", "http://localhost:5174");
+              .AllowAnyOrigin(); // Allow requests from any origin in production
     });
 });
 
