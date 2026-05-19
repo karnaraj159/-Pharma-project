@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1deeb162-1458-4e54-b568-cbb3bb32b396",
+    "medicineId": "c688694c-29fb-410a-9a49-05708b421100",
+    "quantitySold": 1,
+    "soldAt": "2026-05-19T18:47:58.4431321Z"
+  },
+  {
+    "id": "9d3521e3-f02d-44b3-9c05-c48d5f8c9d42",
+    "medicineId": "c20d02a9-cabd-4e7d-a38c-31f19f846fb2",
+    "quantitySold": 1,
+    "soldAt": "2026-05-19T19:14:05.8042053Z"
+  },
+  {
+    "id": "a46b200b-5fbe-4f82-93e8-5dd08b689b71",
+    "medicineId": "c688694c-29fb-410a-9a49-05708b421100",
+    "quantitySold": 1,
+    "soldAt": "2026-05-19T19:14:06.8296803Z"
+  },
+  {
+    "id": "0e5abb89-1561-4ac3-8a90-11a4b80319ab",
+    "medicineId": "c688694c-29fb-410a-9a49-05708b421100",
+    "quantitySold": 1,
+    "soldAt": "2026-05-19T19:14:08.007545Z"
+  },
+  {
+    "id": "b75b4ba3-b211-4ff6-b4f2-22967a3a19cb",
+    "medicineId": "c688694c-29fb-410a-9a49-05708b421100",
+    "quantitySold": 1,
+    "soldAt": "2026-05-19T19:14:09.1102192Z"
+  },
+  {
+    "id": "2ca60b38-1677-4013-b1aa-6536ef433ea3",
+    "medicineId": "c688694c-29fb-410a-9a49-05708b421100",
+    "quantitySold": 1,
+    "soldAt": "2026-05-19T19:14:09.3170038Z"
+  },
+  {
+    "id": "2ae6f753-c8d5-4124-9eaf-f9c3f2cdc892",
+    "medicineId": "c688694c-29fb-410a-9a49-05708b421100",
+    "quantitySold": 1,
+    "soldAt": "2026-05-19T19:14:09.5344443Z"
+  }
+]
